@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Bases Numéricas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <div class="cabecera">
+            <h1>🔢 Conversor de Bases</h1>
+            <p>
+                Convierte números entre Binario, Octal, Decimal y Hexadecimal
+            </p>
+        </div>
+
+        <div class="formulario">
+
+            <label for="numero">Ingrese el número</label>
+            <input type="text" id="numero" placeholder="Ejemplo: 1010">
+
+            <label for="base">Seleccione la base de origen</label>
+            <select id="base">
+                <option value="2">Binaria (Base 2)</option>
+                <option value="8">Octal (Base 8)</option>
+                <option value="10">Decimal (Base 10)</option>
+                <option value="16">Hexadecimal (Base 16)</option>
+            </select>
+
+            <button onclick="convertir()">
+                Convertir
+            </button>
+
+        </div>
+
+        <div id="resultado">
+            <p>Los resultados aparecerán aquí.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
